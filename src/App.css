@@ -1,0 +1,95 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  }
+
+body {
+font-family: Arial, sans-serif;
+background: #f4f6f9;
+color: #333;
+}
+
+.container {
+max-width: 800px;
+margin: 40px auto;
+padding: 20px;
+}
+
+h1 {
+text-align: center;
+color: #243b55;
+margin-bottom: 30px;
+font-size: 36px;
+}
+
+.post-form, .post-card {
+background: white;
+padding: 25px;
+border-radius: 12px;
+margin-bottom: 25px;
+box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+margin-bottom: 18px;
+color: #243b55;
+}
+
+input, textarea {
+width: 100%;
+padding: 13px;
+margin-bottom: 15px;
+border: 1px solid #ccc;
+border-radius: 7px;
+font-size: 16px;
+}
+
+textarea {
+min-height: 120px;
+resize: vertical;
+}
+
+button {
+padding: 11px 18px;
+border: none;
+border-radius: 7px;
+background: #243b55;
+color: white;
+cursor: pointer;
+margin-right: 10px;
+font-size: 14px;
+}
+
+button:hover {
+background: #141e30;
+}
+
+.post-card h3 {
+margin-bottom: 12px;
+color: #243b55;
+font-size: 22px;
+}
+
+.post-card p {
+line-height: 1.6;
+margin-bottom: 18px;
+white-space: pre-wrap;
+}
+
+.posts > p {
+text-align: center;
+color: #777;
+padding: 20px;
+}
+
+@media (max-width: 600px) {
+.container {
+margin: 15px auto;
+padding: 12px;
+}
+
+h1 {
+font-size: 29px;
+}
+  }
